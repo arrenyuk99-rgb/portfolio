@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Da's Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js" defer></script>
+</head>
+
+<body>
+    <!-- 헤더 메뉴 -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="./images/DAYEON-2.png" alt="logo">
+            </div>
+            <nav>
+                <div class="tabs" id="tabs">
+                    <button class="tab-btn active" data-tab="Home">Home</button>
+                    <button class="tab-btn" data-tab="About">About me</button>
+                    <button class="tab-btn" data-tab="Projects">Projects</button>
+                    <button class="tab-btn" data-tab="Skills">Skills</button>
+                    <button class="tab-btn" data-tab="Conatact">Contact me!</button>
+                </div>
+
+                <!-- 햄버거 버튼 -->
+                <button class="hamburger" id="hamburger-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- 메인 home 탭  -->
+        <!-- 홈 섹션 1 -->
+        <section class="panel active" id="Home">
+            <div class="section1">
+                <h1 class="hi"> 안녕하세요, 이다연입니다. <br>
+                    <span id="typing"></span>
+                </h1>
+            </div>
+            <!-- 홈 섹션2: 둘러보기  -->
+            <h3 class="browsersection">둘러보기</h3>
+
+            <div class="browser">
+                <div class="project-home">
+                    <h4>Projects 미리보기</h4>
+                    <br>
+                    <div class="work-home">
+                        <img class="work-nana" src="./images/표지.jpg" alt="잡지표지">
+                        <video src="./images/모서디최종2k.mov" controls width="700" autoplay muted loop></video>
+                    </div>
+
+                </div>
+                <div class="contact-home">
+                    <h4>Contact</h4>
+                    Email: yeondasign@gmail.com or DM
+                    <br>
+                    <h4>SNS</h4>
+                    Instagram: @yeon_da_sign
+                    <br>
+                    X(Twitter): @Da_sign_archive
+                    <br>
+                    Toutube: @yeon_da_sign
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- about me 탭 -->
+    <section class="panel" id="About">
+        <div>
+            <div class="containerabout"> <!--예쁜 글씨 전환 효과 넣으면 이쁠듯 -->
+                <h1>Who am I?</h1>
+            </div>
+            <br>
+            <div class="about-content">
+                <div class="profile">
+                    <img src="./images/profile.JPG" alt="프로필사진">
+                </div>
+                <div class="about-text">
+                    <h3>안녕하세요, 성신여자대학교 디자인과 2학년 이다연입니다.</h3>
+                    <p>
+                        방학마다 서비스를 개발하면서 <br>
+                        기획, 디자인, 개발 등 서비스를 만들어 내는 것에 흥미를 느껴 <br>
+                        현재 서비스 디자인 공학과를 복수전공을 하게되었습니다.<br>
+                        사람들에게 더 나은 방향들을 제안하고, <br>
+                        저만의 서비스를 만들어나가는 것은 참 재밌는 일입니다.
+                    </p>
+
+                    <div class="history">
+                        <br>
+                        <div>
+                            <ul class="school">
+                                <h4>걸어온 길</h4>
+                                <li>2025.03 성신여자대학교 창의융합학부 입학</li>
+                                <li>2026.03 성신여자대학교 디자인과 진입</li>
+                                <li>2026.09 성신여자대학교 서비스 디자인 공학 복수전공</li>
+                            </ul>
+                        </div>
+                        <br>
+                    </div>
+                    <div>
+                    </div>
+                </div>
+    </section>
+
+    <!-- project 탭 -->
+    <section class="panel" id="Projects">
+        </main>
+        <div>
+            <div class="project2">
+                <div>
+                    <h1 class="project1">Projects</h1>
+                </div>
+                <br>
+                <h3 class="EditorialDesgin">Editorial Desgin</h3>
+
+                <div class="albumdesign">
+                    <h2>앨범 디자인</h2>
+                    <br>
+                    힙합 아이돌 LNGSHOT 의 수록곡 'Backseat' 노래를 기반으로
+                    <br>
+                    파랑과 노랑의 선명한 대비, 실루엣과 타이포그래피를 결합한 앨범 리플렛 편집디자인.
+                    <br>
+                    <div class="album">
+                        <img src="./images/앨범커버.JPG" alt="앨범 커버">
+
+                        <img src="./images/앨범내지.JPG" alt="앨범 속지">
+                    </div>
+                </div>
+                <br>
+                <div class="magazin">
+
+                    <h2>잡지 디자인</h2>
+                    <br>
+                    애니메이션 '나나' 를 기반으로 한 2000년대 서브컬처와 펑크 감성을
+                    <br> 콜라주와 타이포그래피로 재구성한 잡지 편집 디자인.
+                    <br>
+                    <div class="nana">
+                        <img src="./images/표지.jpg" alt="표지">
+                        <img src="./images/페이지 1.jpg" alt="표지">
+                        <img src="./images/페이지2.jpg" alt="표지">
+                        <img src="./images/페이지3.jpg" alt="표지">
+                        <img src="./images/페이지4.jpg" alt="표지">
+                        <img src="./images/페이지5.jpg" alt="표지">
+                        <img src="./images/뒷표지.jpg" alt="표지">
+                    </div>
+                </div>
+                <br>
+            </div>
+
+            <div>
+                <h3 class="Teamproject">Team Projects</h3>
+
+                <div class="pocketmonsection">
+                    <h2> '포켓몬 슬립' 앱 리디자인 프로젝트</h2>
+                    <br>
+                    <div>
+                        <ul class="ul">
+                            <li>기간: 2026.09~2026.12</li>
+                            <li>팀명: 쿨쿨 연구소</li>
+                            <li>팀원: 이다연, 박민서, 김민지, 문지호, 장효린</li>
+                            <li>맡은 역할: 팀장, 기획 디자인 영상</li>
+                            <br>
+                            <li>기존의 포켓몬 슬립을 더 간편하고, 더 수면이라는 목적성에 맞게
+                                <br>기능등으로 추가하여 프로토타입으로 제작한 리디자인 프로젝트.
+                            </li><!-- 설명 -->
+                        </ul>
+                    </div>
+
+                    <br>
+                    <h4>프로모션 영상</h4>
+                    <div>
+                        <video src="./images/모서디최종2k.mov" controls width="700" autoplay muted loop></video>
+                    </div>
+                    <br>
+                    <h4>리디자인 주요 페이지</h4>
+                    <div class="pocketmon">
+                        <img src="./images/01 홈.png" alt="홈">
+                        <img src="./images/02 홈 · 루틴 미션.png" alt="홈 루틴미션">
+                        <img src="./images/03 박사님 Q&A.png" alt="박사님 큐앤애이">
+                        <img src="./images/04 계측 중 · 피카츄.png" alt="계측중">
+                        <img src="./images/04 메뉴 (포켓몬 변경 추가).png" alt="메뉴">
+                        <img src="./images/09 일지 탭.png" alt="일지탭">
+                        <img src="./images/10 일지 탭 · 안 읽은 리포트 열림.png" alt="일지탭 안읽은 리포트">
+                        <img src="./images/11 자기 전 루틴 설정.png" alt="자기전루틴설정">
+                    </div>
+
+                    <br>
+                    <div>
+                    </div>
+                </div>
+                <br>
+
+                <div class="robloxsection">
+                    <h2> 로블록스 게임 'Wax Crash!' 제작</h2><br>
+                    <ul class="ul">
+                        <li>기간: 2026.05~ 2026.12</li>
+                        <li>팀명: 방과후 수호대</li>
+                        <li>팀원: 이다연, 박민서, 오하민, 김가빈, 손혜원</li>
+                        <li>맡은 역할: 기획 개발 디자인 마케팅</li>
+                    </ul>
+                    <br>
+                    <div class="gameexplain">
+                        트렌드 기반의 크래프팅 & 소셜 멀티플레이 게임
+                        최근 SNS에서 화제가 된 촉감 만족 ASMR 트렌드 ‘왁뿌(왁스 뿌시기)’를 모티브로,
+                        <br>
+                        재료 조합부터 코팅, 꾸미기, 부수기까지의 전 과정을 인터랙티브하게 구현한 복합형 멀티플레이 게임.
+                        <br>
+                        단순 제작을 넘어 유저 간 결과물 공유, 랭킹 경쟁, 컬렉션 수집 요소를 결합해 지속적인 플레이 동기를 제공한다.
+                    </div>
+                    <br>
+                    <h4> 맵 이미지</h4>
+                    <div class="mainhall">
+                        <img src="./images/14_메인공간 이미지 (1).png" alt="게임전경">
+                    </div>
+                    <br>
+                    <h4> WAX CRASH! 홍보 리플렛 디자인</h4>
+                    <div class="leafletdesign">
+                        <img src="./images/게임리플렛내지.jpg" alt="게임리플렛내지">
+                        <img src="./images/게임리플렛커버.jpg" alt="게임리플렛커버">
+                    </div>
+                </div>
+                <div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills 섹션 탭 -->
+    <section class="panel" id="Skills">
+        <div>
+            <div class="skills">
+                <h1> Skills</h1>
+            </div>
+            <br>
+            <div class="toolicon">
+                <img src="./images/indesign.png" alt="indesign">
+                <img src="./images/illustrator.png" alt="illustrator">
+                <img src="./images/photoshop.png" alt="photoshop">
+                <img src="./images/figma.png" alt="figma">
+            </div>
+        </div>
+    </section>
+
+    <!-- conatact me! 탭-->
+    <section class="panel" id="Conatact">
+        <div>
+            <div class="contact1">
+                <h1>Contact me!</h1>
+            </div>
+            <main>
+                <br>
+                <!-- 섹션 1: 연락처 -->
+                <section id="contact">
+                    <div class="container">
+                        <div class="contact-box">
+                            <div>
+                                <strong>Email</strong>
+                                <p>yeondasign@gmail.com</p>
+                            </div>
+                            <div>
+                                <strong>Instagram</strong>
+                                <p>@yeon_da_sign</p>
+                            </div>
+                            <div>
+                                <strong>X(twitter)</strong>
+                                <p>@da_sign_archive</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+    </section>
+
+    <!-- <div class="row">
+        <div class="box fade">투명도</div>  이거마음에든다 
+    </div> -->
+
+    <!-- 꼬리말  -->
+    <footer>
+        <P> © 2026 Dayeon Lee. All rights reserved. Based in Namyang-ju.
+        </P>
+    </footer>
+
+
+    <!-- Typed.js 타이핑 라이브러리 -->
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+
+    <!-- 자바스크립트 -->
+    <script>
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const tabs = document.getElementById('tabs');
+
+        hamburgerBtn.addEventListener('click', () => {
+            tabs.classList.toggle('active');
+        });
+    </script>
+</body>
+
+
+</html>
